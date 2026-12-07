@@ -1,0 +1,4 @@
+1. Dossier de travail = fichiers en cours ; zone de préparation (git add) = changements sélectionnés ; historique (git commit) = versions enregistrées.
+2. git status montre avant git add les fichiers modifiés/non suivis, et après git add ceux prêts à être commit.
+3. Un message clair après -m aide à comprendre l'historique et retrouver une modification facilement.
+4. Git gère les versions en local sur la machine, tandis que GitHub héberge les dépôts en ligne et facilite le partage.

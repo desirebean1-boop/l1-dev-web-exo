@@ -1,30 +1,99 @@
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --blue: #38bdf8;
+  --yellow: #fbbf24;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
 body {
-    background: #0f172a;
-    color: #e2e8f0;
-    font-family: Arial, Helvetica, sans-serif;
-    max-width: 700px;
-    margin: 2rem auto;
-    padding: 0 1rem;
-    line-height: 1.6;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background: radial-gradient(circle at top, #1e293b 0%, var(--bg) 60%);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: var(--card);
+  border: 1px solid rgba(56, 189, 248, .25);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, .4);
 }
 
 h1 {
-    color: #22c55e;
-    text-align: center;
+  color: var(--blue);
+  text-align: center;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
 }
 
 h2 {
-    color: #fbbf24;
+  color: var(--yellow);
+  margin: 1.5rem 0 .8rem;
+  padding-left: .8rem;
+  border-left: 4px solid var(--yellow);
 }
 
-strong {
-    color: #38bdf8;
-}
+p { margin-bottom: 1rem; }
+
+strong, b { color: var(--blue); }
 
 .photo {
-    display: block;
-    margin: 0 auto 1.5rem;
-    object-fit: cover;
-    border: 3px solid #38bdf8;
-    border-radius: 12px;
+  display: block;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 1.5rem;
+  object-fit: cover;
+  border: 3px solid var(--blue);
+  border-radius: 50%;
+  box-shadow: 0 0 25px rgba(56, 189, 248, .35);
+  transition: transform .3s;
+}
+.photo:hover { transform: scale(1.05); }
+
+
+ul { list-style: none; }
+
+li {
+  margin-bottom: .6rem;
+  padding: .6rem 1rem;
+  background: rgba(56, 189, 248, .08);
+  border-left: 3px solid var(--blue);
+  border-radius: 8px;
+  transition: transform .2s, background .2s;
+}
+li:hover {
+  background: rgba(56, 189, 248, .16);
+  transform: translateX(6px);
+}
+
+@media (max-width: 480px) {
+  .container { padding: 1.2rem; }
+}
+
+/* Liens de navigation en blanc */
+nav a,
+nav a:visited,
+nav a:focus,
+.main-nav a,
+.main-nav a:visited,
+.main-nav a:focus {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Au passage de la souris */
+nav a:hover,
+.main-nav a:hover {
+    color: #7c6d6d;
+    background-color: #2563eb;
 }
